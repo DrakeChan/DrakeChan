@@ -7,6 +7,8 @@
 
 # Yu Chen · 陈豫
 
+**[Open Porelab, the interactive research portfolio](https://drakechan.github.io/DrakeChan/)**
+
 ### `$ whoami`
 
 Computational materials researcher and PhD candidate in Chemical Engineering at Pusan National University. I study how molecules behave in porous materials and build simulation tools that connect atomistic models to adsorption experiments.
