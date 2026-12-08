@@ -1,46 +1,19 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-mg-still.png">
-  <img src="assets/profile-mg.gif" alt="Porous by Design: rotating Mg-MOF-74 supercell with CO₂ and H₂O, alternating between a structural and an ASCII view" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/porous-by-design-ascii-still.png">
+  <img src="assets/porous-by-design-ascii.gif" alt="Porous by Design: an ASCII cutaway of the Mg-MOF-74 channel with illustrative motion of CO₂ molecules" width="100%">
 </picture>
 
-<sub>Mg-MOF-74: <a href="https://github.com/Chung-Research-Group/RASPA3-MBX/blob/b56c306/calculations/MOF74-CO2/morse/calculation/Mg_MOF74_pacman/298K/1e5Pa/Mg_MOF74_pacman.cif">public crystal structure</a> · CO₂ and H₂O motion is illustrative.</sub>
+<sub>Mg-MOF-74: <a href="https://github.com/Chung-Research-Group/RASPA3-MBX/blob/b56c306/calculations/MOF74-CO2/morse/calculation/Mg_MOF74_pacman/298K/1e5Pa/Mg_MOF74_pacman.cif">public crystal structure</a> · CO₂ motion is illustrative.</sub>
 
 # Yu Chen · 陈豫
 
+**[Open Porelab, the interactive research portfolio](https://drakechan.github.io/DrakeChan/)**
 
 ### `$ whoami`
 
 Computational materials researcher and PhD candidate in Chemical Engineering at Pusan National University. I study how molecules behave in porous materials and build simulation tools that connect atomistic models to adsorption experiments.
 
 [ORCID](https://orcid.org/0000-0002-6530-0974) · [Research group](https://chung-research-group.github.io/)
-
-## `$ ls ./crystals`
-
-Open a crystal below to see it here. The two renderings alternate every 10 seconds.
-
-<details>
-<summary><strong>02 · CALF-20</strong> <code>[ Zn / 3×3×3 supercell ]</code></summary>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-calf-still.png">
-  <img src="assets/profile-calf.gif" alt="Rotating alpha-CALF-20 supercell with illustrative CO₂ and H₂O" width="100%">
-</picture>
-
-α-CALF-20 crystal coordinates from [Chen et al.](https://doi.org/10.1021/acsmaterialslett.3c00930.s002), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Repeated into a supercell and rendered as a demonstration.
-
-</details>
-
-<details>
-<summary><strong>03 · UiO-66</strong> <code>[ Zr / 2×2×2 supercell ]</code></summary>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-uio-still.png">
-  <img src="assets/profile-uio.gif" alt="Rotating UiO-66 supercell with illustrative CO₂ and H₂O" width="100%">
-</picture>
-
-Pristine UiO-66 crystal coordinates from [RASPA2](https://github.com/iRASPA/RASPA2/blob/master/structures/mofs/cif/UIO-66.cif), based on Cavka et al. The moving guests are illustrative, not simulated adsorption or hydration.
-
-</details>
 
 ## `$ ls ./projects`
 
